@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-labelledby="title">
+  <!-- Brand colours: ink #1F2233, cyan #00E5FF, pink #FF2FA0, purple #7C4DFF -->
+  <title id="title">Day to day linked dots</title>
+  <rect width="48" height="48" rx="16" fill="#1F2233"/>
+  <path d="M13 24h22" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-dasharray="2 4"/>
+  <circle cx="14" cy="24" r="6.5" fill="#00E5FF"/>
+  <circle cx="24" cy="24" r="6.5" fill="#FF2FA0"/>
+  <circle cx="34" cy="24" r="6.5" fill="#7C4DFF"/>
+  <circle cx="14" cy="24" r="2" fill="#1F2233"/>
+  <circle cx="24" cy="24" r="2" fill="#1F2233"/>
+  <circle cx="34" cy="24" r="2" fill="#1F2233"/>
+</svg>
